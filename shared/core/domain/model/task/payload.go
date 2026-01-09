@@ -5,8 +5,9 @@ type CreateTaskCommand struct {
 }
 
 type CreateTaskResult struct {
-	ID       string `json:"id"`
-	Finished bool   `json:"finished"`
+	ID       string      `json:"id"`
+	Finished bool        `json:"finished"`
+	Summary  TaskSummary `json:"summary"`
 }
 
 type DivideTaskCommand struct {
