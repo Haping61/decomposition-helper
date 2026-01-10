@@ -1,17 +1,17 @@
-package task_handler
+package taskhandler
 
 import (
 	"context"
-	"external-api/internal/app/commands/commands_task"
+	commandstask "external-api/internal/app/commands/commands_task"
 	"shared/core/domain/model/task"
 )
 
 type DivideTaskHandler struct {
-	cmd *commands_task.DivideTaskCommandHandler
+	cmd *commandstask.DivideTaskCommandHandler
 }
 
 func DivideCreateTaskHandler(
-	cmd *commands_task.DivideTaskCommandHandler,
+	cmd *commandstask.DivideTaskCommandHandler,
 ) *DivideTaskHandler {
 	return &DivideTaskHandler{
 		cmd: cmd,

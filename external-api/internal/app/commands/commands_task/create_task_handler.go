@@ -1,4 +1,4 @@
-package commands_task
+package commandstask
 
 import (
 	"context"
