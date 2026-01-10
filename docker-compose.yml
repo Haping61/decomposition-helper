@@ -1,0 +1,9 @@
+version: '3.9'
+
+services:
+  external-api:
+    build: 
+      context: .
+      dockerfile: external-api/Dockerfile
+    ports:
+      - "8080:8080"
